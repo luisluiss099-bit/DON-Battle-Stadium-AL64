@@ -1,5 +1,7 @@
 # ⚔️ Battle Stadium D.O.N — Port Oficial AL64
 
+![Battle Stadium D.O.N AL64](imagens/banner-don.png)
+
 **O clássico de luta do PlayStation 2, agora no seu celular Android.** 📱
 
 Mais um projeto do **Android Legacy Project** 🕹️
@@ -29,6 +31,13 @@ Para usar este port, é **obrigatório** ter:
 - 🖥️ **A BIOS original do PS2**, extraída do seu próprio console
 
 Este projeto **não distribui** o jogo nem a BIOS. Você precisa fornecer os seus próprios arquivos, obtidos legalmente da sua cópia original e do seu console.
+
+## 📸 Capturas de tela
+
+| | |
+|---|---|
+| ![Captura de tela 1](imagens/captura-1.jpg) | ![Captura de tela 2](imagens/captura-2.jpg) |
+| ![Captura de tela 3](imagens/captura-3.jpg) | ![Captura de tela 4](imagens/captura-4.jpg) |
 
 ## ⬇️ Download
 
