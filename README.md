@@ -21,6 +21,15 @@ Este é o **port oficial AL64** do Android Legacy Project: o Battle Stadium D.O.
 - ✅ **Feito para Android** — pensado para jogar no celular, em qualquer lugar
 - ✅ **Projeto do Android Legacy Project** — preservação de clássicos, como o Gangstar Rio Legacy
 
+## ⚠️ Requisitos obrigatórios
+
+Para usar este port, é **obrigatório** ter:
+
+- 💿 **A ISO da sua cópia original do jogo** Battle Stadium D.O.N de PlayStation 2
+- 🖥️ **A BIOS original do PS2**, extraída do seu próprio console
+
+Este projeto **não distribui** o jogo nem a BIOS. Você precisa fornecer os seus próprios arquivos, obtidos legalmente da sua cópia original e do seu console.
+
 ## ⬇️ Download
 
 🚧 **Em breve!** A primeira versão do APK será publicada aqui mesmo, na aba **Releases** deste repositório. Fique de olho! 👀
