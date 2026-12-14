@@ -32,7 +32,7 @@ Este projeto **não distribui** o jogo nem a BIOS. Você precisa fornecer os seu
 
 ## ⬇️ Download
 
-🚧 **Em breve!** A primeira versão do APK será publicada aqui mesmo, na aba **Releases** deste repositório. Fique de olho! 👀
+✅ **Versão v0.6.0 disponível!** Baixe o APK na aba [**Releases**](https://github.com/luisluiss099-bit/DON-Battle-Stadium-AL64/releases/tag/v0.6.0) deste repositório.
 
 ## 🔧 Instalação
 
